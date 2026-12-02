@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="moq test/MauiApp3/Kino klatka.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
